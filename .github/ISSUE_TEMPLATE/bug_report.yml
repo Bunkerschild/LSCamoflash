@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a reproducible problem.
+body:
+- type: markdown
+  attributes:
+    value: For security reports follow SECURITY.md. Omit secrets, serial numbers, device IDs and raw dumps.
+- type: textarea
+  id: field0
+  attributes:
+    label: Device, hardware revision and LSCamoflash version
+  validations:
+    required: true
+- type: textarea
+  id: field1
+  attributes:
+    label: Steps to reproduce
+  validations:
+    required: true
+- type: textarea
+  id: field2
+  attributes:
+    label: Expected and actual result
+  validations:
+    required: true
+- type: textarea
+  id: field3
+  attributes:
+    label: Redacted error excerpt
+  validations:
+    required: false
