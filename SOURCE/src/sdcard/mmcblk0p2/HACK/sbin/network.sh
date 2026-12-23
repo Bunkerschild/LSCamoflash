@@ -125,7 +125,7 @@ if [ "$network_mode" != "tuya" ]; then
 				fi
 			else
 				# fallback to previous ps-based check
-				$ps w | $grep udhcpc | $grep -v grep | $awk '{print $1}' >/dev/null 2>&1 || {
+				$ps w | $grep udhcpc | $grep -v grep >/dev/null 2>&1 || {
 					echo "udhcpc not running, restarting network..."
 					$sd_sbin/network.sh &
 					exit 0
