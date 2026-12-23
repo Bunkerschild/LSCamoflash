@@ -1,0 +1,30 @@
+name: Device compatibility
+description: Report a specific camera and firmware combination.
+body:
+- type: markdown
+  attributes:
+    value: For security reports follow SECURITY.md. Omit secrets, serial numbers, device IDs and raw dumps.
+- type: textarea
+  id: field0
+  attributes:
+    label: Model, board, sensor if known and firmware version
+  validations:
+    required: true
+- type: textarea
+  id: field1
+  attributes:
+    label: LSCamoflash version and operating mode
+  validations:
+    required: true
+- type: textarea
+  id: field2
+  attributes:
+    label: Working, failing and untested features after cold boot
+  validations:
+    required: true
+- type: textarea
+  id: field3
+  attributes:
+    label: Executable checksum and redacted diagnostic excerpt
+  validations:
+    required: false
